@@ -1,0 +1,120 @@
+<en-US>
+0.4.29
+- More realistic battles: soldiers close to true weapon reach, hits land as the weapon strikes, targets stagger back in dust and fall away from the blow.
+- Much smoother on phones, far fewer stutters.
+- No more units stuck or spinning in place; smooth passage through city gates.
+- Rebuilt tech tree for every civilization, with new units and buildings.
+- Smarter AI sieges: rams switch targets when crowded, troops fight soldiers and villagers first; AI walls have gates.
+</en-US>
+<vi>
+0.4.29
+- Giao tranh chân thật: lính áp sát đúng tầm vũ khí, đòn trúng đúng lúc vũ khí chạm, người trúng đòn giật lùi, tung bụi, ngã ra xa theo hướng đòn.
+- Mượt hơn nhiều trên điện thoại, bớt khựng hình rõ rệt.
+- Lính và dân hết kẹt, hết xoay tại chỗ; qua cổng thành mượt mà.
+- Cây công nghệ làm lại cho từng phe, thêm đơn vị và công trình mới.
+- Máy công thành khôn hơn: xe húc chật chỗ thì sang nhà khác, lính đánh quân và dân trước rồi mới phá nhà; tường có cổng.
+</vi>
+<de-DE>
+0.4.29
+- Echtere Kämpfe: Soldaten rücken auf Waffenreichweite heran, Treffer sitzen beim Aufprall, Getroffene taumeln im Staub zurück und fallen in Schlagrichtung.
+- Kaum noch Ruckler auf Smartphones.
+- Keine festhängenden oder kreiselnden Einheiten mehr; flüssig durch Stadttore.
+- Neuer Technologiebaum für jede Zivilisation, neue Einheiten und Gebäude.
+- Klügere KI: Rammen wechseln bei Gedränge das Ziel, Truppen bekämpfen zuerst Soldaten und Dorfbewohner; Mauern mit Toren.
+</de-DE>
+<es-ES>
+0.4.29
+- Combates más realistas: cada arma a su alcance real, impacto cuando el arma toca, heridos que retroceden entre polvo y caen según el golpe.
+- Mucho más fluido en móviles, menos tirones.
+- Las unidades ya no se atascan ni giran en el sitio; cruzan puertas con fluidez.
+- Árbol tecnológico rehecho por civilización; nuevas unidades y edificios.
+- IA más lista: arietes que cambian de objetivo si no caben, tropas que atacan antes a soldados y aldeanos, murallas con puertas.
+</es-ES>
+<fr-FR>
+0.4.29
+- Combats réalistes : vraie portée des armes, coups portés à l'impact, cibles qui reculent dans la poussière et tombent selon le coup.
+- Bien plus fluide sur téléphone, moins de saccades.
+- Plus d'unités bloquées ou qui tournent sur place ; portes franchies en douceur.
+- Arbre technologique refait par civilisation, nouvelles unités et bâtiments.
+- IA plus maligne : béliers qui changent de cible faute de place, troupes visant d'abord soldats et villageois, murs avec portes.
+</fr-FR>
+<id>
+0.4.29
+- Pertempuran nyata: prajurit mendekat sesuai jangkauan senjata, serangan kena saat senjata menyentuh, korban terdorong mundur berdebu dan jatuh searah pukulan.
+- Jauh lebih mulus di ponsel, minim patah-patah.
+- Unit tak lagi macet atau berputar di tempat; mulus lewat gerbang kota.
+- Pohon teknologi dirombak untuk tiap peradaban, unit dan bangunan baru.
+- AI lebih cerdas: pendobrak pindah sasaran saat sesak, pasukan melawan prajurit dan penduduk dulu; tembok bergerbang.
+</id>
+<it-IT>
+0.4.29
+- Battaglie realistiche: vera portata delle armi, colpi che arrivano quando l'arma tocca, chi è colpito arretra nella polvere e cade nel verso del colpo.
+- Molto più fluido sui telefoni, meno scatti.
+- Unità che non si bloccano più né girano su sé stesse; porte superate con fluidità.
+- Albero tecnologico rifatto per civiltà, nuove unità ed edifici.
+- IA più astuta: arieti che cambiano bersaglio se manca spazio, truppe che puntano prima soldati e cittadini, mura con porte.
+</it-IT>
+<ja-JP>
+0.4.29
+- よりリアルな戦闘：兵士は武器の届く距離まで詰め寄り、武器が当たった瞬間にダメージ。被弾した兵はのけぞって土ぼこりを上げ、打たれた方向へ倒れます。
+- スマホでの動作が大幅に滑らかに。カクつきが激減。
+- 兵士や市民が引っかかったり、その場で回転したりしなくなり、城門もスムーズに通過。
+- 全文明のテクノロジーツリーを作り直し、新ユニットと新建築を追加。
+- AIの攻城が賢く：破城槌は混雑時に別の建物へ移り、兵は先に兵士と市民を倒してから建物を攻撃。AIは門付きの城壁を建設。
+</ja-JP>
+<ko-KR>
+0.4.29
+- 더 사실적인 전투: 병사가 무기 사거리까지 다가서고, 무기가 닿는 순간 피해가 들어가며, 맞은 병사는 흙먼지를 일으키며 밀려나고 타격 방향으로 쓰러집니다.
+- 휴대폰에서 훨씬 부드러워져 끊김이 크게 줄었습니다.
+- 병사와 주민이 더 이상 끼이거나 제자리에서 돌지 않고, 성문을 매끄럽게 통과합니다.
+- 모든 문명의 기술 트리를 새로 만들고 새 유닛과 건물을 추가했습니다.
+- 더 똑똑한 AI 공성: 공성추는 자리가 좁으면 다른 건물로 옮기고, 병사는 군대와 주민을 먼저 상대한 뒤 건물을 부숩니다. AI가 성문 달린 성벽을 짓습니다.
+</ko-KR>
+<pt-BR>
+0.4.29
+- Batalhas mais realistas: alcance real de cada arma, golpes que acertam quando a arma toca, atingidos que recuam na poeira e caem na direção do golpe.
+- Muito mais fluido no celular, bem menos travadas.
+- Unidades não ficam mais presas nem girando no lugar; portões sem travar.
+- Árvore tecnológica refeita para cada civilização, novas unidades e construções.
+- IA mais esperta: aríetes trocam de alvo sem espaço, tropas enfrentam primeiro soldados e aldeões, muralhas com portões.
+</pt-BR>
+<ru-RU>
+0.4.29
+- Реалистичнее бои: воины сходятся на дистанцию оружия, удар проходит в момент касания, раненый отшатывается в пыли и падает по направлению удара.
+- Гораздо плавнее на телефонах, рывков заметно меньше.
+- Отряды не застревают и не крутятся на месте; плавно проходят через ворота.
+- Древо технологий переработано для каждой цивилизации, новые отряды и здания.
+- Умнее ИИ при осаде: тараны меняют цель при тесноте, войска сначала бьют воинов и жителей; стены ИИ с воротами.
+</ru-RU>
+<th>
+0.4.29
+- การต่อสู้สมจริงขึ้น: ทหารเข้าประชิดตามระยะอาวุธจริง ดาเมจเข้าตอนอาวุธกระทบพอดี ผู้ถูกตีเซถอยหลัง ฝุ่นฟุ้ง และล้มไปตามทิศของการโจมตี
+- ลื่นขึ้นมากบนมือถือ อาการกระตุกลดลงชัดเจน
+- ทหารและชาวบ้านไม่ติดขัดหรือหมุนอยู่กับที่อีกต่อไป เดินผ่านประตูเมืองได้ลื่นไหล
+- ทำต้นไม้เทคโนโลยีใหม่ทั้งหมดสำหรับทุกอารยธรรม พร้อมหน่วยและสิ่งก่อสร้างใหม่
+- AI ล้อมเมืองฉลาดขึ้น: รถกระทุ้งย้ายไปอาคารอื่นเมื่อแออัด ทหารจัดการกองทัพและชาวบ้านก่อนแล้วค่อยทำลายอาคาร และ AI สร้างกำแพงพร้อมประตู
+</th>
+<tr-TR>
+0.4.29
+- Daha gerçekçi savaşlar: silahın gerçek menzili, darbe silah değdiği an işler, vurulan toz içinde sendeler ve darbe yönüne düşer.
+- Telefonlarda çok daha akıcı, takılmalar belirgin şekilde azaldı.
+- Birlikler artık takılıp kalmıyor, yerinde dönmüyor; kapılardan akıcı geçiyor.
+- Her medeniyet için yeni teknoloji ağacı; yeni birlikler ve binalar.
+- Daha akıllı yapay zekâ: koçbaşları kalabalıkta hedef değiştirir, askerler önce asker ve köylülerle savaşır; surlarda kapı var.
+</tr-TR>
+<zh-CN>
+0.4.29
+- 战斗更真实：士兵逼近到武器真正的攻击距离，武器击中的瞬间才造成伤害，被击中者向后踉跄、扬起尘土，并顺着攻击方向倒下。
+- 手机上流畅许多，卡顿明显减少。
+- 士兵和村民不再卡住或原地打转，穿过城门更顺畅。
+- 重做每个文明的科技树，新增兵种和建筑。
+- AI 攻城更聪明：冲车拥挤时会转攻其他建筑，部队先对付士兵和村民再拆建筑；AI 会修建带城门的城墙。
+</zh-CN>
+<zh-TW>
+0.4.29
+- 戰鬥更真實：士兵逼近到武器真正的攻擊距離，武器擊中的瞬間才造成傷害，被擊中者向後踉蹌、揚起塵土，並順著攻擊方向倒下。
+- 手機上流暢許多，卡頓明顯減少。
+- 士兵和村民不再卡住或原地打轉，穿過城門更順暢。
+- 重做每個文明的科技樹，新增兵種與建築。
+- AI 攻城更聰明：衝車擁擠時會轉攻其他建築，部隊先對付士兵和村民再拆建築；AI 會建造附城門的城牆。
+</zh-TW>
