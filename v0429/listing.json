@@ -1,0 +1,392 @@
+{
+  "en-us": {
+    "description": "Real-time strategy (RTS) war game in 3D: build an empire, raise great armies and conquer the ancient world. Play offline against AI or online in ranked PvP, with cross-play between Windows PC and phone.\n\nPick one of 16 civilizations, each with its own units, heroes, buildings and play style: Athens, Âu Lạc, Britons, Carthage, Gauls, Germans, Han, Iberians, Kush, Macedon, Maurya, Persia, Ptolemaic Egypt, Rome, Seleucids, Sparta.\n\n🔥 NEW: REALISTIC BATTLES\n• Soldiers close in to their true weapon reach: swords up close, spears farther, long pikes farthest\n• Every melee hit lands the moment the weapon strikes; targets stagger back, kick up dust and fall away from the blow\n• Rebuilt tech tree for every civilization, with new units and buildings\n• Smarter AI: rams switch to another building when crowded, troops take on soldiers and villagers before buildings, and AI walls come with gates\n• Smoother on phones with far fewer stutters; units no longer get stuck or spin in place and pass through city gates smoothly\n\n🗺️ 177 BATTLE MAPS\n• Plains, islands, great rivers, desert oases, snow forests, mountain passes and volcanoes\n• Random maps, four seasons and huge battlefields, plus a map editor\n\n⚔️ STRATEGY & COMBAT\n• Infantry, archers, cavalry, war elephants, siege engines, 8 kinds of warships\n• 40+ historical heroes with unique skills\n• Formations, unit counters, range, walls, gates and terrain – win with tactics, not just numbers\n\n🏯 BUILD & GROW\n• Gather food, wood, stone and metal; grow a village into a capital\n• Three phases Village → Town → City, dozens of technologies, unique wonders per civilization\n• Walls, towers, gates and harbors; naval landings on island maps\n\n📴 SINGLE PLAYER – OFFLINE\n• Play with no internet against smart AI of several difficulty levels\n• Campaign and skirmish on any map\n\n🌐 MULTIPLAYER – COMPETITIVE\n• Seasonal ranked PvP, solo and team matches\n• Cross-play: PC and phone players fight together in the same match\n• Voice chat, friends, clans and leaderboards\n\n✨ Sharp 3D terrain, natural water reflections and a smooth, steady frame rate on phones, gaming PCs and modest laptops alike. No ads, nothing sold for real money. 15 languages.\n\nℹ️ When there are not enough real players, matches (including ranked) may include AI opponents or allies matched to your rank.\n\nSome graphics, sounds and music by Wildfire Games, licensed CC BY-SA 3.0. Privacy policy: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — Terms: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "Real-time strategy war game in 3D: build an empire and conquer the ancient world. 16 civilizations, 177 maps, offline vs AI and ranked PvP with PC and phone players in the same match.",
+    "whatsNew": "0.4.29\n- More realistic battles: soldiers close to true weapon reach, hits land as the weapon strikes, targets stagger back in dust and fall away from the blow.\n- Much smoother on phones, far fewer stutters.\n- No more units stuck or spinning in place; smooth passage through city gates.\n- Rebuilt tech tree for every civilization, with new units and buildings.\n- Smarter AI sieges: rams switch targets when crowded, troops fight soldiers and villagers first; AI walls have gates.",
+    "features": [
+      "16 civilizations, each with its own units, heroes, buildings and play style",
+      "Infantry, archers, cavalry, war elephants, siege engines and 8 kinds of warships",
+      "40+ historical heroes with unique skills",
+      "Formations, unit counters, range and terrain – win with tactics, not just numbers",
+      "Grow a village into a capital through three phases, dozens of technologies and unique wonders",
+      "177 maps: plains, islands, rivers, oases, snow forests, mountain passes – offline vs AI or map editor",
+      "Seasonal ranked PvP, solo and team – PC and phone players in the same match",
+      "No ads, nothing sold for real money; 15 languages",
+      "Realistic battles: true weapon reach, hits land on the strike, targets stagger back and fall"
+    ],
+    "searchTerms": [
+      "real-time strategy",
+      "RTS",
+      "war strategy",
+      "ancient empire",
+      "offline strategy",
+      "base building",
+      "multiplayer PvP"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "vi-vn": {
+    "description": "Game chiến thuật thời gian thực (RTS) đồ hoạ 3D: xây dựng đế chế, chỉ huy đại quân và chinh phục thế giới cổ đại. Chơi ngoại tuyến với máy hoặc PvP xếp hạng trực tuyến, máy tính Windows và điện thoại chơi chung một trận.\n\nChọn 1 trong 16 nền văn minh, mỗi phe có lính, anh hùng, công trình và lối chơi riêng: Ai Cập Ptolemaios, Athen, Âu Lạc, Ba Tư, Briton, Carthage, Gaul, German, Iberia, Kush, La Mã, Macedonia, Maurya, Nhà Hán, Seleukos, Sparta.\n\n🔥 MỚI: GIAO TRANH CHÂN THẬT\n• Lính áp sát đúng tầm vũ khí: kiếm đánh sát người, giáo đứng xa hơn, giáo dài xa nhất\n• Đòn cận chiến trúng đúng lúc vũ khí chạm; người trúng đòn giật lùi, tung bụi và ngã ra xa theo hướng đòn\n• Cây công nghệ làm lại đầy đủ cho từng phe, thêm đơn vị và công trình mới\n• Đối thủ máy khôn hơn: xe húc chật chỗ thì sang nhà khác, lính đánh quân và dân trước rồi mới phá nhà, xây tường có cổng\n• Mượt hơn trên điện thoại, bớt khựng hình rõ rệt; lính và dân không còn kẹt hay xoay tại chỗ, qua cổng thành mượt mà\n\n🗺️ 177 BẢN ĐỒ\n• Đồng bằng, hải đảo, sông lớn, ốc đảo sa mạc, rừng tuyết, đèo núi, núi lửa\n• Bản đồ ngẫu nhiên, bốn mùa, chiến trường khổng lồ và trình chỉnh sửa bản đồ\n\n⚔️ CHIẾN THUẬT & CHIẾN ĐẤU\n• Bộ binh, cung thủ, kỵ binh, voi chiến, máy công thành, 8 loại chiến thuyền\n• Hơn 40 anh hùng lịch sử với kỹ năng riêng\n• Đội hình, khắc chế binh chủng, tầm bắn, tường thành, cổng thành và địa hình – thắng bằng chiến thuật chứ không chỉ bằng số đông\n\n🏯 XÂY DỰNG & PHÁT TRIỂN\n• Khai thác lương thực, gỗ, đá, kim loại; xây làng thành kinh thành\n• Ba thời kỳ Làng → Thị trấn → Thành thị, hàng chục công nghệ, kỳ quan riêng từng phe\n• Tường thành, tháp canh, cổng thành, bến cảng; đổ bộ trên bản đồ hải đảo\n\n📴 MỘT NGƯỜI CHƠI – NGOẠI TUYẾN\n• Chơi không cần mạng, đấu với máy thông minh nhiều cấp độ\n• Chiến dịch và trận tự do trên mọi bản đồ\n\n🌐 NHIỀU NGƯỜI CHƠI – CẠNH TRANH\n• PvP xếp hạng theo mùa, đấu đơn và đấu đội\n• Máy tính và điện thoại chơi chung một trận\n• Trò chuyện thoại, kết bạn, bang hội, bảng xếp hạng\n\n✨ Địa hình 3D sắc nét, mặt nước phản chiếu tự nhiên, khung hình mượt và đều trên điện thoại, máy tính chơi game lẫn máy tính xách tay phổ thông. Không quảng cáo, không bán gì bằng tiền thật. 15 ngôn ngữ.\n\nℹ️ Khi không đủ người chơi thật, trận đấu (kể cả xếp hạng) có thể có đối thủ hoặc đồng đội do máy điều khiển, trình độ hợp với hạng của bạn.\n\nMột số hình ảnh, âm thanh và nhạc của Wildfire Games, giấy phép CC BY-SA 3.0. Chính sách quyền riêng tư: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — Điều khoản: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "Game chiến thuật thời gian thực 3D: xây đế chế, chinh phục thế giới cổ đại. 16 nền văn minh, 177 bản đồ, chơi ngoại tuyến với máy, PvP xếp hạng – máy tính và điện thoại chung một trận.",
+    "whatsNew": "0.4.29\n- Giao tranh chân thật: lính áp sát đúng tầm vũ khí, đòn trúng đúng lúc vũ khí chạm, người trúng đòn giật lùi, tung bụi, ngã ra xa theo hướng đòn.\n- Mượt hơn nhiều trên điện thoại, bớt khựng hình rõ rệt.\n- Lính và dân hết kẹt, hết xoay tại chỗ; qua cổng thành mượt mà.\n- Cây công nghệ làm lại cho từng phe, thêm đơn vị và công trình mới.\n- Máy công thành khôn hơn: xe húc chật chỗ thì sang nhà khác, lính đánh quân và dân trước rồi mới phá nhà; tường có cổng.",
+    "features": [
+      "16 nền văn minh, mỗi phe có lính, anh hùng, công trình và lối chơi riêng",
+      "Bộ binh, cung thủ, kỵ binh, voi chiến, máy công thành và 8 loại chiến thuyền",
+      "Hơn 40 anh hùng lịch sử với kỹ năng riêng",
+      "Đội hình, khắc chế binh chủng, tầm bắn, địa hình – thắng bằng chiến thuật chứ không chỉ bằng số đông",
+      "Từ làng lên kinh thành qua ba thời kỳ, hàng chục công nghệ và kỳ quan riêng từng phe",
+      "177 bản đồ: đồng bằng, hải đảo, sông lớn, ốc đảo, rừng tuyết, đèo núi – chơi ngoại tuyến với máy hoặc tự tạo bản đồ",
+      "PvP xếp hạng theo mùa, đấu đơn và đấu đội – máy tính và điện thoại chung một trận",
+      "Không quảng cáo, không bán gì bằng tiền thật; 15 ngôn ngữ",
+      "Giao tranh chân thật: áp sát đúng tầm vũ khí, đòn trúng đúng lúc, giật lùi khi trúng đòn"
+    ],
+    "searchTerms": [
+      "chiến thuật thời gian thực",
+      "RTS",
+      "game chiến thuật",
+      "đế chế cổ đại",
+      "ngoại tuyến",
+      "xây dựng",
+      "PvP"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "de-de": {
+    "description": "Errichte ein Imperium, befehlige gewaltige Heere und erobere die antike Welt – ein 3D-Echtzeitstrategiespiel (RTS) für Windows-PC mit Crossplay: PC- und Handyspieler treten in derselben Partie an.\n\nWähle eine von 16 Zivilisationen, jede mit eigenen Einheiten, Helden, Gebäuden und eigenem Spielstil: Athen, Âu Lạc, Briten, Gallier, Germanen, Han, Iberer, Karthago, Kusch, Makedonien, Maurya, Persien, Ptolemäisches Ägypten, Rom, Seleukiden, Sparta.\n\n🔥 NEU: REALISTISCHE KÄMPFE\n• Soldaten rücken bis auf echte Waffenreichweite heran: Schwerter ganz nah, Speere weiter, lange Piken am weitesten\n• Jeder Nahkampftreffer sitzt im Moment des Aufpralls; Getroffene taumeln zurück, wirbeln Staub auf und fallen in Schlagrichtung\n• Neu aufgebauter Technologiebaum für jede Zivilisation, mit neuen Einheiten und Gebäuden\n• Klügere KI: Rammen wechseln bei Gedränge zu einem anderen Gebäude, Truppen bekämpfen erst Soldaten und Dorfbewohner, dann Gebäude, und KI-Mauern haben Tore\n• Flüssiger auf Smartphones mit deutlich weniger Rucklern; Einheiten hängen nicht mehr fest, drehen sich nicht auf der Stelle und ziehen flüssig durch Stadttore\n\n🗺️ 177 KARTEN\n• Ebenen, Inseln, große Flüsse, Wüstenoasen, Schneewälder, Gebirgspässe und Vulkane\n• Zufallskarten, vier Jahreszeiten, riesige Schlachtfelder und Karteneditor\n\n⚔️ STRATEGIE & KAMPF\n• Infanterie, Bogenschützen, Kavallerie, Kriegselefanten, Belagerungswaffen, 8 Arten von Kriegsschiffen\n• Über 40 historische Helden mit einzigartigen Fähigkeiten\n• Formationen, Konter, Reichweite und Gelände – siege mit Taktik, nicht nur mit Masse\n\n🏯 AUFBAUEN & WACHSEN\n• Sammle Nahrung, Holz, Stein und Metall; mach aus einem Dorf eine Hauptstadt\n• Drei Phasen Dorf → Stadt → Metropole, Dutzende Technologien, eigene Weltwunder für jede Zivilisation\n• Mauern, Türme, Tore und Häfen\n\n📴 EINZELSPIELER – OFFLINE\n• Spiele ohne Internet gegen eine KI mit mehreren Schwierigkeitsstufen\n• Kampagne, 25 Länder, vier Jahreszeiten, riesige Karten\n• Karteneditor für deine eigenen Schlachtfelder\n\n🌐 MEHRSPIELER – WETTKAMPF\n• Saisonales Ranglisten-PvP, Solo- und Teampartien\n• Crossplay: PC- und Handyspieler kämpfen in derselben Partie\n• Sprachchat, Freunde, Clans und Bestenlisten\n\n📱 Scharfes 3D-Gelände, natürliche Wasserspiegelungen und eine flüssige, stabile Bildrate auf Smartphones, Gaming-PCs und einfachen Laptops. Keine Werbung, keine Käufe mit echtem Geld. 15 Sprachen.\n\nℹ️ Wenn nicht genug echte Spieler verfügbar sind, können Partien (auch Ranglistenpartien) KI-Gegner oder KI-Verbündete enthalten, die zu deinem Rang passen.\n\nEinige Grafiken, Sounds und Musikstücke von Wildfire Games, lizenziert unter CC BY-SA 3.0. Datenschutzerklärung: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — Nutzungsbedingungen: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "Errichte ein Imperium und erobere die antike Welt in diesem 3D-Echtzeitstrategiespiel. 16 Zivilisationen, 177 Karten, offline gegen die KI oder im Ranglisten-PvP, in dem PC- und Handyspieler gemeinsam antreten.",
+    "whatsNew": "0.4.29\n- Echtere Kämpfe: Soldaten rücken auf Waffenreichweite heran, Treffer sitzen beim Aufprall, Getroffene taumeln im Staub zurück und fallen in Schlagrichtung.\n- Kaum noch Ruckler auf Smartphones.\n- Keine festhängenden oder kreiselnden Einheiten mehr; flüssig durch Stadttore.\n- Neuer Technologiebaum für jede Zivilisation, neue Einheiten und Gebäude.\n- Klügere KI: Rammen wechseln bei Gedränge das Ziel, Truppen bekämpfen zuerst Soldaten und Dorfbewohner; Mauern mit Toren.",
+    "features": [
+      "16 Zivilisationen, jede mit eigenen Einheiten, Helden, Gebäuden und Spielstil",
+      "Infanterie, Bogenschützen, Kavallerie, Kriegselefanten, Belagerungswaffen und 8 Arten von Kriegsschiffen",
+      "Über 40 historische Helden mit einzigartigen Fähigkeiten",
+      "Formationen, Konter, Reichweite und Gelände – Taktik schlägt Masse",
+      "Vom Dorf zur Hauptstadt: drei Phasen, Dutzende Technologien und eigene Weltwunder",
+      "177 Karten: Ebenen, Inseln, Flüsse, Oasen, Schneewälder, Gebirgspässe – offline gegen die KI oder Karteneditor",
+      "Saisonales Ranglisten-PvP solo und im Team – PC und Handy in derselben Partie",
+      "Keine Werbung, keine Echtgeldkäufe; 15 Sprachen",
+      "Realistische Kämpfe: echte Waffenreichweite, Treffer beim Aufprall, Getroffene taumeln zurück"
+    ],
+    "searchTerms": [
+      "Echtzeitstrategie",
+      "RTS",
+      "Strategiespiel",
+      "Antike",
+      "Offline",
+      "Aufbaustrategie",
+      "Mehrspieler PvP"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "es-es": {
+    "description": "Construye un imperio, dirige grandes ejércitos y conquista el mundo antiguo: un juego de estrategia en tiempo real (RTS) en 3D para PC con Windows, con juego cruzado para que jugadores de PC y de móvil compartan la misma partida.\n\nElige una de las 16 civilizaciones, cada una con sus propias unidades, héroes, edificios y estilo de juego: Atenas, Âu Lạc, Britanos, Cartago, Egipto ptolemaico, Esparta, Galos, Germanos, Han, Íberos, Kush, Macedonia, Maurya, Persia, Roma, Seléucidas.\n\n🔥 NOVEDAD: COMBATES REALISTAS\n• Los soldados se acercan a su alcance real: espadas cuerpo a cuerpo, lanzas más lejos, picas largas aún más\n• Cada golpe cuerpo a cuerpo impacta justo cuando el arma toca; el herido retrocede, levanta polvo y cae en la dirección del golpe\n• Árbol tecnológico rehecho para cada civilización, con nuevas unidades y edificios\n• IA más lista: los arietes pasan a otro edificio si no hay sitio, las tropas atacan soldados y aldeanos antes que edificios, y sus murallas tienen puertas\n• Más fluido en móviles, con muchos menos tirones; las unidades ya no se atascan ni giran en el sitio y cruzan las puertas con fluidez\n\n🗺️ 177 MAPAS\n• Llanuras, islas, grandes ríos, oasis del desierto, bosques nevados, pasos de montaña y volcanes\n• Mapas aleatorios, cuatro estaciones, campos de batalla enormes y editor de mapas\n\n⚔️ ESTRATEGIA Y COMBATE\n• Infantería, arqueros, caballería, elefantes de guerra, máquinas de asedio y 8 tipos de buques de guerra\n• Más de 40 héroes históricos con habilidades únicas\n• Formaciones, ventajas entre unidades, alcance y terreno: gana con táctica, no solo con números\n\n🏯 CONSTRUYE Y CRECE\n• Recoge comida, madera, piedra y metal; convierte una aldea en una capital\n• Tres fases Aldea → Pueblo → Ciudad, decenas de tecnologías y maravillas únicas para cada civilización\n• Murallas, torres, puertas y puertos\n\n📴 UN JUGADOR – SIN CONEXIÓN\n• Juega sin internet contra una IA con varios niveles de dificultad\n• Campaña, 25 territorios, cuatro estaciones y mapas enormes\n• Editor de mapas para crear tus propios campos de batalla\n\n🌐 MULTIJUGADOR – COMPETITIVO\n• PvP clasificatorio por temporadas, partidas individuales y por equipos\n• Juego cruzado: jugadores de PC y de móvil luchan en la misma partida\n• Chat de voz, amigos, clanes y clasificaciones\n\n📱 Terreno 3D nítido, reflejos naturales en el agua y una tasa de fotogramas fluida y estable en móviles, PC gaming y portátiles modestos. Sin anuncios y sin nada a la venta con dinero real. 15 idiomas.\n\nℹ️ Cuando no hay suficientes jugadores reales, las partidas (incluidas las clasificatorias) pueden incluir rivales o aliados controlados por la IA acordes a tu rango.\n\nAlgunos gráficos, sonidos y música de Wildfire Games, con licencia CC BY-SA 3.0. Política de privacidad: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — Términos: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "Construye un imperio y conquista el mundo antiguo en este juego de estrategia en tiempo real en 3D. 16 civilizaciones, 177 mapas, partidas sin conexión contra la IA y PvP clasificatorio con jugadores de PC y móvil en la misma partida.",
+    "whatsNew": "0.4.29\n- Combates más realistas: cada arma a su alcance real, impacto cuando el arma toca, heridos que retroceden entre polvo y caen según el golpe.\n- Mucho más fluido en móviles, menos tirones.\n- Las unidades ya no se atascan ni giran en el sitio; cruzan puertas con fluidez.\n- Árbol tecnológico rehecho por civilización; nuevas unidades y edificios.\n- IA más lista: arietes que cambian de objetivo si no caben, tropas que atacan antes a soldados y aldeanos, murallas con puertas.",
+    "features": [
+      "16 civilizaciones, cada una con sus propias unidades, héroes, edificios y estilo de juego",
+      "Infantería, arqueros, caballería, elefantes de guerra, máquinas de asedio y 8 tipos de buques de guerra",
+      "Más de 40 héroes históricos con habilidades únicas",
+      "Formaciones, ventajas entre unidades, alcance y terreno: gana con táctica, no solo con números",
+      "De aldea a capital en tres fases, con decenas de tecnologías y maravillas únicas",
+      "177 mapas: llanuras, islas, ríos, oasis, bosques nevados, pasos de montaña – sin conexión contra la IA o editor",
+      "PvP clasificatorio por temporadas, individual y por equipos, con PC y móvil en la misma partida",
+      "Sin anuncios ni compras con dinero real; 15 idiomas",
+      "Combates realistas: alcance real de cada arma, golpes en el momento justo, heridos que retroceden"
+    ],
+    "searchTerms": [
+      "estrategia en tiempo real",
+      "RTS",
+      "juego de guerra",
+      "imperio antiguo",
+      "sin conexión",
+      "construcción",
+      "multijugador"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "fr-fr": {
+    "description": "Bâtissez un empire, commandez de grandes armées et conquérez le monde antique : un jeu de stratégie en temps réel (RTS) en 3D pour PC Windows, avec cross-play pour que joueurs PC et mobile s'affrontent dans la même partie.\n\nChoisissez l'une des 16 civilisations, chacune avec ses unités, ses héros, ses bâtiments et son style de jeu : Athènes, Âu Lạc, Bretons, Carthage, Égypte ptolémaïque, Gaulois, Germains, Han, Ibères, Koush, Macédoine, Maurya, Perse, Rome, Séleucides, Sparte.\n\n🔥 NOUVEAU : COMBATS RÉALISTES\n• Les soldats s'approchent à la vraie portée de leur arme : épées au contact, lances plus loin, longues piques encore plus loin\n• Chaque coup au corps à corps porte au moment de l'impact ; la cible recule, soulève la poussière et tombe dans le sens du coup\n• Arbre technologique refait pour chaque civilisation, avec de nouvelles unités et de nouveaux bâtiments\n• IA plus maligne : les béliers passent à un autre bâtiment quand la place manque, les troupes combattent soldats et villageois avant les bâtiments, et ses murs ont des portes\n• Plus fluide sur téléphone, avec beaucoup moins de saccades ; les unités ne restent plus bloquées, ne tournent plus sur place et franchissent les portes en douceur\n\n🗺️ 177 CARTES\n• Plaines, îles, grands fleuves, oasis du désert, forêts enneigées, cols de montagne et volcans\n• Cartes aléatoires, quatre saisons, champs de bataille immenses et éditeur de cartes\n\n⚔️ STRATÉGIE ET COMBAT\n• Infanterie, archers, cavalerie, éléphants de guerre, engins de siège, 8 types de navires de guerre\n• Plus de 40 héros historiques aux compétences uniques\n• Formations, contres entre unités, portée et terrain : gagnez par la tactique, pas seulement par le nombre\n\n🏯 BÂTIR ET PROSPÉRER\n• Récoltez nourriture, bois, pierre et métal ; faites d'un village une capitale\n• Trois phases Village → Bourg → Cité, des dizaines de technologies, des merveilles propres à chaque civilisation\n• Remparts, tours, portes et ports\n\n📴 SOLO – HORS LIGNE\n• Jouez sans internet contre une IA à plusieurs niveaux de difficulté\n• Campagne, 25 contrées, quatre saisons, cartes immenses\n• Éditeur de cartes pour créer vos propres champs de bataille\n\n🌐 MULTIJOUEUR – COMPÉTITIF\n• PvP classé par saisons, en solo et en équipe\n• Cross-play : joueurs PC et mobile combattent dans la même partie\n• Chat vocal, amis, clans et classements\n\n📱 Relief 3D net, reflets d'eau naturels et fréquence d'images fluide et stable sur téléphone, PC de jeu et portables modestes. Aucune publicité, rien à acheter avec de l'argent réel. 15 langues.\n\nℹ️ Lorsqu'il n'y a pas assez de joueurs réels, les parties (y compris classées) peuvent inclure des adversaires ou des alliés contrôlés par l'IA, adaptés à votre rang.\n\nCertains graphismes, sons et musiques de Wildfire Games, sous licence CC BY-SA 3.0. Politique de confidentialité : https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — Conditions d'utilisation : https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "Bâtissez un empire et conquérez le monde antique dans ce jeu de stratégie en temps réel en 3D. 16 civilisations, 177 cartes, parties hors ligne contre l'IA et PvP classé où joueurs PC et mobile partagent la même partie.",
+    "whatsNew": "0.4.29\n- Combats réalistes : vraie portée des armes, coups portés à l'impact, cibles qui reculent dans la poussière et tombent selon le coup.\n- Bien plus fluide sur téléphone, moins de saccades.\n- Plus d'unités bloquées ou qui tournent sur place ; portes franchies en douceur.\n- Arbre technologique refait par civilisation, nouvelles unités et bâtiments.\n- IA plus maligne : béliers qui changent de cible faute de place, troupes visant d'abord soldats et villageois, murs avec portes.",
+    "features": [
+      "16 civilisations, chacune avec ses unités, ses héros, ses bâtiments et son style de jeu",
+      "Infanterie, archers, cavalerie, éléphants de guerre, engins de siège et 8 types de navires de guerre",
+      "Plus de 40 héros historiques aux compétences uniques",
+      "Formations, contres, portée et terrain : la tactique l'emporte sur le nombre",
+      "D'un village à une capitale en trois phases, avec des dizaines de technologies et des merveilles uniques",
+      "177 cartes : plaines, îles, fleuves, oasis, forêts enneigées, cols – hors ligne contre l’IA ou éditeur",
+      "PvP classé par saisons, en solo ou en équipe, PC et mobile dans la même partie",
+      "Aucune publicité, aucun achat en argent réel ; 15 langues",
+      "Combats réalistes : vraie portée des armes, coups portés à l'impact, cibles qui reculent"
+    ],
+    "searchTerms": [
+      "stratégie temps réel",
+      "RTS",
+      "jeu de guerre",
+      "empire antique",
+      "hors ligne",
+      "construction",
+      "multijoueur"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "id-id": {
+    "description": "Bangun kekaisaran, pimpin pasukan besar, dan taklukkan dunia kuno – game strategi real-time (RTS) 3D untuk PC Windows, dengan cross-play sehingga pemain PC dan ponsel bertanding dalam pertandingan yang sama.\n\nPilih satu dari 16 peradaban, masing-masing dengan unit, pahlawan, bangunan, dan gaya bermain sendiri: Athena, Âu Lạc, Britania, Galia, Jermanik, Han, Iberia, Kartago, Kush, Makedonia, Maurya, Mesir Ptolemaik, Persia, Romawi, Seleukia, Sparta.\n\n🔥 BARU: PERTEMPURAN NYATA\n• Prajurit mendekat sesuai jangkauan senjata: pedang dari dekat, tombak lebih jauh, tombak panjang paling jauh\n• Setiap serangan jarak dekat kena tepat saat senjata menyentuh; yang terkena terdorong mundur, debu mengepul, lalu jatuh searah pukulan\n• Pohon teknologi dirombak untuk tiap peradaban, dengan unit dan bangunan baru\n• AI lebih cerdas: pendobrak pindah ke bangunan lain saat sesak, pasukan melawan prajurit dan penduduk dulu baru bangunan, dan tembok AI kini bergerbang\n• Lebih mulus di ponsel dengan jauh lebih sedikit patah-patah; unit tak lagi macet atau berputar di tempat dan melewati gerbang kota dengan mulus\n\n🗺️ 177 PETA\n• Dataran, pulau, sungai besar, oasis gurun, hutan salju, celah gunung, dan gunung berapi\n• Peta acak, empat musim, medan perang raksasa, dan editor peta\n\n⚔️ STRATEGI & PERTEMPURAN\n• Infanteri, pemanah, kavaleri, gajah perang, mesin pengepung, 8 jenis kapal perang\n• Lebih dari 40 pahlawan bersejarah dengan kemampuan unik\n• Formasi, unit penangkal, jarak serang, dan medan – menang dengan taktik, bukan sekadar jumlah\n\n🏯 BANGUN & BERKEMBANG\n• Kumpulkan makanan, kayu, batu, dan logam; kembangkan desa menjadi ibu kota\n• Tiga fase Desa → Kota Kecil → Kota Besar, puluhan teknologi, keajaiban khas tiap peradaban\n• Tembok, menara, gerbang, dan pelabuhan\n\n📴 PEMAIN TUNGGAL – OFFLINE\n• Main tanpa internet melawan AI dengan beberapa tingkat kesulitan\n• Kampanye, 25 wilayah, empat musim, peta raksasa\n• Editor peta untuk membuat medan perangmu sendiri\n\n🌐 MULTIPEMAIN – KOMPETITIF\n• PvP peringkat musiman, pertandingan solo dan tim\n• Cross-play: pemain PC dan ponsel bertempur dalam pertandingan yang sama\n• Obrolan suara, teman, klan, dan papan peringkat\n\n📱 Medan 3D tajam, pantulan air alami, dan frame rate mulus serta stabil di ponsel, PC gaming, maupun laptop sederhana. Tanpa iklan, tidak ada yang dijual dengan uang sungguhan. 15 bahasa.\n\nℹ️ Jika pemain sungguhan tidak cukup, pertandingan (termasuk peringkat) dapat berisi lawan atau sekutu AI yang sesuai dengan peringkatmu.\n\nSebagian grafis, suara, dan musik dari Wildfire Games, berlisensi CC BY-SA 3.0. Kebijakan privasi: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — Ketentuan: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "Bangun kekaisaran dan taklukkan dunia kuno dalam game strategi real-time 3D. 16 peradaban, 177 peta, main offline melawan AI, dan PvP peringkat dengan pemain PC dan ponsel dalam pertandingan yang sama.",
+    "whatsNew": "0.4.29\n- Pertempuran nyata: prajurit mendekat sesuai jangkauan senjata, serangan kena saat senjata menyentuh, korban terdorong mundur berdebu dan jatuh searah pukulan.\n- Jauh lebih mulus di ponsel, minim patah-patah.\n- Unit tak lagi macet atau berputar di tempat; mulus lewat gerbang kota.\n- Pohon teknologi dirombak untuk tiap peradaban, unit dan bangunan baru.\n- AI lebih cerdas: pendobrak pindah sasaran saat sesak, pasukan melawan prajurit dan penduduk dulu; tembok bergerbang.",
+    "features": [
+      "16 peradaban, masing-masing dengan unit, pahlawan, bangunan, dan gaya bermain sendiri",
+      "Infanteri, pemanah, kavaleri, gajah perang, mesin pengepung, dan 8 jenis kapal perang",
+      "Lebih dari 40 pahlawan bersejarah dengan kemampuan unik",
+      "Formasi, unit penangkal, jarak serang, dan medan – taktik mengalahkan jumlah",
+      "Kembangkan desa menjadi ibu kota melalui tiga fase, puluhan teknologi, dan keajaiban khas",
+      "177 peta: dataran, pulau, sungai, oasis, hutan salju, celah gunung – offline melawan AI atau editor peta",
+      "PvP peringkat musiman, solo dan tim – PC dan ponsel dalam pertandingan yang sama",
+      "Tanpa iklan, tanpa pembelian dengan uang sungguhan; 15 bahasa",
+      "Pertempuran nyata: jangkauan senjata asli, serangan kena tepat waktu, musuh terdorong mundur"
+    ],
+    "searchTerms": [
+      "strategi real-time",
+      "RTS",
+      "game perang",
+      "kerajaan kuno",
+      "offline",
+      "membangun kota",
+      "multipemain"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "it-it": {
+    "description": "Costruisci un impero, guida grandi eserciti e conquista il mondo antico: un gioco di strategia in tempo reale (RTS) in 3D per PC Windows, con cross-play che riunisce giocatori PC e smartphone nella stessa partita.\n\nScegli una delle 16 civiltà, ognuna con unità, eroi, edifici e stile di gioco propri: Atene, Âu Lạc, Britanni, Cartagine, Egitto tolemaico, Galli, Germani, Han, Iberi, Kush, Macedonia, Maurya, Persia, Roma, Seleucidi, Sparta.\n\n🔥 NOVITÀ: BATTAGLIE REALISTICHE\n• I soldati si avvicinano alla vera portata dell'arma: spade a contatto, lance più lontano, picche lunghe ancora di più\n• Ogni colpo in mischia arriva nell'istante in cui l'arma tocca; chi è colpito arretra, solleva polvere e cade nella direzione del colpo\n• Albero tecnologico rifatto per ogni civiltà, con nuove unità ed edifici\n• IA più astuta: gli arieti passano a un altro edificio se manca spazio, le truppe affrontano soldati e cittadini prima degli edifici e le sue mura hanno porte\n• Più fluido sui telefoni, con molti meno scatti; le unità non si bloccano più, non girano su sé stesse e attraversano le porte senza intoppi\n\n🗺️ 177 MAPPE\n• Pianure, isole, grandi fiumi, oasi nel deserto, foreste innevate, passi montani e vulcani\n• Mappe casuali, quattro stagioni, campi di battaglia enormi ed editor di mappe\n\n⚔️ STRATEGIA E COMBATTIMENTO\n• Fanteria, arcieri, cavalleria, elefanti da guerra, macchine d'assedio, 8 tipi di navi da guerra\n• Oltre 40 eroi storici con abilità uniche\n• Formazioni, counter tra unità, gittata e terreno: vinci con la tattica, non solo con i numeri\n\n🏯 COSTRUISCI E CRESCI\n• Raccogli cibo, legno, pietra e metallo; trasforma un villaggio in una capitale\n• Tre fasi Villaggio → Paese → Città, decine di tecnologie, meraviglie uniche per ogni civiltà\n• Mura, torri, porte e porti\n\n📴 GIOCATORE SINGOLO – OFFLINE\n• Gioca senza internet contro un'IA con diversi livelli di difficoltà\n• Campagna, 25 terre, quattro stagioni, mappe enormi\n• Editor di mappe per creare i tuoi campi di battaglia\n\n🌐 MULTIGIOCATORE – COMPETITIVO\n• PvP classificato a stagioni, partite in singolo e a squadre\n• Cross-play: giocatori PC e smartphone combattono nella stessa partita\n• Chat vocale, amici, clan e classifiche\n\n📱 Terreno 3D nitido, riflessi naturali dell'acqua e frame rate fluido e stabile su telefoni, PC da gioco e portatili modesti. Nessuna pubblicità, nulla in vendita con denaro reale. 15 lingue.\n\nℹ️ Quando non ci sono abbastanza giocatori reali, le partite (anche quelle classificate) possono includere avversari o alleati controllati dall'IA, adeguati al tuo grado.\n\nAlcune grafiche, suoni e musiche di Wildfire Games, con licenza CC BY-SA 3.0. Informativa sulla privacy: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — Termini: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "Costruisci un impero e conquista il mondo antico in questo strategico in tempo reale in 3D. 16 civiltà, 177 mappe, partite offline contro l'IA e PvP classificato con giocatori PC e smartphone nella stessa partita.",
+    "whatsNew": "0.4.29\n- Battaglie realistiche: vera portata delle armi, colpi che arrivano quando l'arma tocca, chi è colpito arretra nella polvere e cade nel verso del colpo.\n- Molto più fluido sui telefoni, meno scatti.\n- Unità che non si bloccano più né girano su sé stesse; porte superate con fluidità.\n- Albero tecnologico rifatto per civiltà, nuove unità ed edifici.\n- IA più astuta: arieti che cambiano bersaglio se manca spazio, truppe che puntano prima soldati e cittadini, mura con porte.",
+    "features": [
+      "16 civiltà, ognuna con unità, eroi, edifici e stile di gioco propri",
+      "Fanteria, arcieri, cavalleria, elefanti da guerra, macchine d'assedio e 8 tipi di navi da guerra",
+      "Oltre 40 eroi storici con abilità uniche",
+      "Formazioni, counter, gittata e terreno: la tattica batte i numeri",
+      "Da villaggio a capitale in tre fasi, con decine di tecnologie e meraviglie uniche",
+      "177 mappe: pianure, isole, fiumi, oasi, foreste innevate, passi montani – offline contro l’IA o editor",
+      "PvP classificato a stagioni, in singolo e a squadre, con PC e smartphone nella stessa partita",
+      "Nessuna pubblicità, nessun acquisto con denaro reale; 15 lingue",
+      "Battaglie realistiche: vera portata delle armi, colpi al momento giusto, nemici che arretrano"
+    ],
+    "searchTerms": [
+      "strategia in tempo reale",
+      "RTS",
+      "gioco di guerra",
+      "impero antico",
+      "offline",
+      "costruzione",
+      "multigiocatore"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "ja-jp": {
+    "description": "帝国を築き、大軍を率いて古代世界を制覇しよう。Windows PC向けの3Dリアルタイムストラテジー（RTS）です。クロスプレイに対応し、PCとスマートフォンのプレイヤーが同じ試合で戦えます。\n\n16の文明から1つを選択。それぞれが固有のユニット、英雄、建物、プレイスタイルを持っています：アテネ、Âu Lạc、ブリトン、カルタゴ、ガリア、ゲルマン、漢、イベリア、クシュ、マケドニア、マウリヤ、ペルシア、プトレマイオス朝エジプト、ローマ、セレウコス朝、スパルタ。\n\n🔥 新要素：リアルな戦闘\n• 兵士は武器の本当の間合いまで詰め寄る：剣は接近戦、槍はやや遠く、長槍は最も遠くから\n• 近接攻撃は武器が当たった瞬間に命中。被弾した兵はのけぞって土ぼこりを上げ、打たれた方向へ倒れる\n• 全文明のテクノロジーツリーを作り直し、新ユニットと新建築を追加\n• より賢いAI：破城槌は混雑すると別の建物へ移り、兵は兵士と市民を先に倒してから建物を攻撃、城壁には門も設置\n• スマホでより滑らかに、カクつきが激減。ユニットが引っかかったりその場で回転したりせず、城門もスムーズに通過\n\n🗺️ 177マップ\n• 平原、島、大河、砂漠のオアシス、雪の森、山岳の峠、火山\n• ランダムマップ、四季、広大な戦場、マップエディター\n\n⚔️ 戦略と戦闘\n• 歩兵、弓兵、騎兵、戦象、攻城兵器、8種類の軍船\n• 固有スキルを持つ40人以上の歴史上の英雄\n• 陣形、兵種の相性、射程、地形――数ではなく戦術で勝利をつかめ\n\n🏯 建設と発展\n• 食料、木材、石材、金属を集め、村を首都へと発展させよう\n• 村 → 町 → 都市の3つの時代、数十のテクノロジー、文明ごとの固有の驚異\n• 城壁、塔、城門、港\n\n📴 シングルプレイ – オフライン\n• インターネット不要。難易度を選べるAIと対戦\n• キャンペーン、25の地域、四季、広大なマップ\n• 自分だけの戦場を作れるマップエディター\n\n🌐 マルチプレイ – 対戦\n• シーズン制のランク対戦（PvP）、ソロ戦とチーム戦\n• クロスプレイ：PCとスマートフォンのプレイヤーが同じ試合で対戦\n• ボイスチャット、フレンド、クラン、ランキング\n\n📱 くっきりした3D地形、自然な水面の反射、スマホ・ゲーミングPC・手頃なノートPCのどれでも滑らかで安定したフレームレート。広告なし、課金要素なし。15言語対応。\n\nℹ️ 実際のプレイヤーが足りない場合、試合（ランク戦を含む）には、あなたのランクに合わせたAIの対戦相手や味方が参加することがあります。\n\n一部のグラフィック、サウンド、音楽はWildfire Gamesによるもので、CC BY-SA 3.0ライセンスで提供されています。プライバシーポリシー：https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — 利用規約：https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "帝国を築き古代世界を制覇する3Dリアルタイムストラテジー。16の文明、177マップ、AIとのオフライン対戦、そしてPCとスマートフォンが同じ試合で戦えるランク対戦。",
+    "whatsNew": "0.4.29\n- よりリアルな戦闘：兵士は武器の届く距離まで詰め寄り、武器が当たった瞬間にダメージ。被弾した兵はのけぞって土ぼこりを上げ、打たれた方向へ倒れます。\n- スマホでの動作が大幅に滑らかに。カクつきが激減。\n- 兵士や市民が引っかかったり、その場で回転したりしなくなり、城門もスムーズに通過。\n- 全文明のテクノロジーツリーを作り直し、新ユニットと新建築を追加。\n- AIの攻城が賢く：破城槌は混雑時に別の建物へ移り、兵は先に兵士と市民を倒してから建物を攻撃。AIは門付きの城壁を建設。",
+    "features": [
+      "16の文明、それぞれ固有のユニット、英雄、建物、プレイスタイル",
+      "歩兵、弓兵、騎兵、戦象、攻城兵器、8種類の軍船",
+      "固有スキルを持つ40人以上の歴史上の英雄",
+      "陣形、兵種の相性、射程、地形を活かした戦術バトル",
+      "3つの時代を経て村を首都へ。数十のテクノロジーと文明ごとの驚異",
+      "177マップ：平原、島、大河、オアシス、雪の森、山岳の峠 ― AIとのオフライン対戦やマップエディター",
+      "シーズン制ランク対戦（ソロ・チーム）、PCとスマートフォンが同じ試合に",
+      "広告なし、課金要素なし、15言語対応",
+      "リアルな戦闘：武器ごとの本当の間合い、当たった瞬間のダメージ、のけぞる被弾演出"
+    ],
+    "searchTerms": [
+      "リアルタイムストラテジー",
+      "RTS",
+      "戦略ゲーム",
+      "古代",
+      "オフライン",
+      "街づくり",
+      "マルチプレイ"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "ko-kr": {
+    "description": "제국을 건설하고 대군을 지휘해 고대 세계를 정복하세요. Windows PC용 3D 실시간 전략(RTS) 게임으로, 크로스플레이를 지원해 PC와 휴대폰 플레이어가 같은 경기에서 함께 싸웁니다.\n\n16개 문명 중 하나를 선택하세요. 문명마다 고유한 유닛, 영웅, 건물, 플레이 스타일이 있습니다: 갈리아, 게르만, 로마, 마우리아, 마케도니아, 브리튼, 셀레우코스, 스파르타, 아테네, 이베리아, 카르타고, 쿠시, 페르시아, 프톨레마이오스 이집트, 한, Âu Lạc.\n\n🔥 새로운 기능: 사실적인 전투\n• 병사가 무기의 실제 사거리까지 다가섭니다: 검은 바짝, 창은 조금 멀리, 장창은 가장 멀리\n• 근접 공격은 무기가 닿는 순간 명중하고, 맞은 병사는 밀려나며 흙먼지를 일으키고 타격 방향으로 쓰러집니다\n• 모든 문명의 기술 트리를 새로 만들고 새 유닛과 건물 추가\n• 더 똑똑한 AI: 공성추는 자리가 좁으면 다른 건물로 옮기고, 병사는 군대와 주민을 먼저 상대한 뒤 건물을 공격하며, 성벽에 성문을 냅니다\n• 휴대폰에서 더 부드럽고 끊김이 크게 줄었습니다. 유닛이 끼이거나 제자리에서 돌지 않고 성문을 매끄럽게 통과합니다\n\n🗺️ 177개 지도\n• 평원, 섬, 큰 강, 사막 오아시스, 설원 숲, 산악 고개, 화산\n• 무작위 지도, 사계절, 거대한 전장, 맵 에디터\n\n⚔️ 전략과 전투\n• 보병, 궁수, 기병, 전투 코끼리, 공성 병기, 8종의 전함\n• 고유 스킬을 가진 40명 이상의 역사 속 영웅\n• 진형, 병종 상성, 사거리, 지형 – 숫자가 아닌 전술로 승리하세요\n\n🏯 건설과 성장\n• 식량, 목재, 석재, 금속을 모아 마을을 수도로 키우세요\n• 마을 → 도시 → 대도시의 세 시대, 수십 가지 기술, 문명별 고유 불가사의\n• 성벽, 탑, 성문, 항구\n\n📴 싱글 플레이 – 오프라인\n• 인터넷 없이 여러 난이도의 AI와 대결\n• 캠페인, 25개 지역, 사계절, 거대한 맵\n• 나만의 전장을 만드는 맵 에디터\n\n🌐 멀티플레이 – 경쟁\n• 시즌제 랭크 PvP, 개인전과 팀전\n• 크로스플레이: PC와 휴대폰 플레이어가 같은 경기에서 대결\n• 음성 채팅, 친구, 클랜, 순위표\n\n📱 선명한 3D 지형, 자연스러운 물 반사, 휴대폰·게이밍 PC·평범한 노트북 모두에서 부드럽고 안정적인 프레임. 광고 없음, 현금 판매 없음. 15개 언어 지원.\n\nℹ️ 실제 플레이어가 부족하면 경기(랭크 경기 포함)에 내 랭크에 맞는 AI 상대나 아군이 참여할 수 있습니다.\n\n일부 그래픽, 사운드, 음악은 Wildfire Games의 작품이며 CC BY-SA 3.0 라이선스를 따릅니다. 개인정보 처리방침: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — 이용약관: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "제국을 건설하고 고대 세계를 정복하는 3D 실시간 전략 게임. 16개 문명, 177개 지도, AI와의 오프라인 대전, PC와 휴대폰이 같은 경기에서 맞붙는 랭크 PvP.",
+    "whatsNew": "0.4.29\n- 더 사실적인 전투: 병사가 무기 사거리까지 다가서고, 무기가 닿는 순간 피해가 들어가며, 맞은 병사는 흙먼지를 일으키며 밀려나고 타격 방향으로 쓰러집니다.\n- 휴대폰에서 훨씬 부드러워져 끊김이 크게 줄었습니다.\n- 병사와 주민이 더 이상 끼이거나 제자리에서 돌지 않고, 성문을 매끄럽게 통과합니다.\n- 모든 문명의 기술 트리를 새로 만들고 새 유닛과 건물을 추가했습니다.\n- 더 똑똑한 AI 공성: 공성추는 자리가 좁으면 다른 건물로 옮기고, 병사는 군대와 주민을 먼저 상대한 뒤 건물을 부숩니다. AI가 성문 달린 성벽을 짓습니다.",
+    "features": [
+      "16개 문명, 각각 고유한 유닛, 영웅, 건물, 플레이 스타일",
+      "보병, 궁수, 기병, 전투 코끼리, 공성 병기, 8종의 전함",
+      "고유 스킬을 가진 40명 이상의 역사 속 영웅",
+      "진형, 병종 상성, 사거리, 지형 – 숫자보다 전술",
+      "세 시대에 걸쳐 마을을 수도로, 수십 가지 기술과 문명별 불가사의",
+      "177개 지도: 평원, 섬, 큰 강, 오아시스, 설원 숲, 산악 고개 – AI와 오프라인 대전 또는 맵 에디터",
+      "시즌제 랭크 PvP 개인전·팀전 – PC와 휴대폰이 같은 경기에서",
+      "광고 없음, 현금 결제 없음, 15개 언어",
+      "사실적인 전투: 무기별 실제 사거리, 닿는 순간의 타격, 밀려나는 피격 연출"
+    ],
+    "searchTerms": [
+      "실시간 전략",
+      "RTS",
+      "전략 게임",
+      "고대 제국",
+      "오프라인",
+      "건설",
+      "멀티플레이"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "pt-br": {
+    "description": "Construa um império, comande grandes exércitos e conquiste o mundo antigo – um jogo de estratégia em tempo real (RTS) em 3D para PC com Windows, com cross-play para que jogadores de PC e celular se enfrentem na mesma partida.\n\nEscolha uma das 16 civilizações, cada uma com suas próprias unidades, heróis, construções e estilo de jogo: Atenas, Âu Lạc, Bretões, Cartago, Egito Ptolomaico, Esparta, Gauleses, Germânicos, Han, Ibéricos, Kush, Macedônia, Maurya, Pérsia, Roma, Selêucidas.\n\n🔥 NOVIDADE: BATALHAS REALISTAS\n• Soldados chegam ao alcance real da arma: espadas no corpo a corpo, lanças mais longe, piques longos mais longe ainda\n• Cada golpe corpo a corpo acerta no instante em que a arma toca; o atingido recua, levanta poeira e cai na direção do golpe\n• Árvore tecnológica refeita para cada civilização, com novas unidades e construções\n• IA mais esperta: aríetes passam para outra construção quando falta espaço, tropas enfrentam soldados e aldeões antes das construções e as muralhas da IA têm portões\n• Mais fluido no celular, com bem menos travadas; as unidades não ficam mais presas nem girando no lugar e passam pelos portões com fluidez\n\n🗺️ 177 MAPAS\n• Planícies, ilhas, grandes rios, oásis no deserto, florestas nevadas, passagens montanhosas e vulcões\n• Mapas aleatórios, quatro estações, campos de batalha gigantes e editor de mapas\n\n⚔️ ESTRATÉGIA E COMBATE\n• Infantaria, arqueiros, cavalaria, elefantes de guerra, máquinas de cerco, 8 tipos de navios de guerra\n• Mais de 40 heróis históricos com habilidades únicas\n• Formações, vantagens entre unidades, alcance e terreno – vença com tática, não só com números\n\n🏯 CONSTRUA E CRESÇA\n• Colete comida, madeira, pedra e metal; transforme uma vila em capital\n• Três fases Vila → Cidade → Metrópole, dezenas de tecnologias, maravilhas únicas de cada civilização\n• Muralhas, torres, portões e portos\n\n📴 UM JOGADOR – OFFLINE\n• Jogue sem internet contra uma IA com vários níveis de dificuldade\n• Campanha, 25 regiões, quatro estações, mapas gigantes\n• Editor de mapas para criar seus próprios campos de batalha\n\n🌐 MULTIJOGADOR – COMPETITIVO\n• PvP ranqueado por temporadas, partidas solo e em equipe\n• Cross-play: jogadores de PC e celular lutam na mesma partida\n• Chat de voz, amigos, clãs e rankings\n\n📱 Terreno 3D nítido, reflexos naturais na água e taxa de quadros fluida e estável em celulares, PCs gamer e notebooks simples. Sem anúncios, nada vendido por dinheiro real. 15 idiomas.\n\nℹ️ Quando não há jogadores reais suficientes, as partidas (inclusive ranqueadas) podem incluir oponentes ou aliados controlados pela IA, de acordo com o seu ranque.\n\nAlguns gráficos, sons e músicas da Wildfire Games, licenciados sob CC BY-SA 3.0. Política de privacidade: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — Termos: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "Construa um império e conquiste o mundo antigo neste jogo de estratégia em tempo real em 3D. 16 civilizações, 177 mapas, partidas offline contra a IA e PvP ranqueado com jogadores de PC e celular na mesma partida.",
+    "whatsNew": "0.4.29\n- Batalhas mais realistas: alcance real de cada arma, golpes que acertam quando a arma toca, atingidos que recuam na poeira e caem na direção do golpe.\n- Muito mais fluido no celular, bem menos travadas.\n- Unidades não ficam mais presas nem girando no lugar; portões sem travar.\n- Árvore tecnológica refeita para cada civilização, novas unidades e construções.\n- IA mais esperta: aríetes trocam de alvo sem espaço, tropas enfrentam primeiro soldados e aldeões, muralhas com portões.",
+    "features": [
+      "16 civilizações, cada uma com suas próprias unidades, heróis, construções e estilo de jogo",
+      "Infantaria, arqueiros, cavalaria, elefantes de guerra, máquinas de cerco e 8 tipos de navios de guerra",
+      "Mais de 40 heróis históricos com habilidades únicas",
+      "Formações, vantagens entre unidades, alcance e terreno – a tática vence os números",
+      "Transforme uma vila em capital em três fases, com dezenas de tecnologias e maravilhas únicas",
+      "177 mapas: planícies, ilhas, rios, oásis, florestas nevadas, montanhas – offline contra a IA ou editor",
+      "PvP ranqueado por temporadas, solo e em equipe – PC e celular na mesma partida",
+      "Sem anúncios, sem compras com dinheiro real; 15 idiomas",
+      "Batalhas realistas: alcance real das armas, golpes no momento certo, inimigos que recuam"
+    ],
+    "searchTerms": [
+      "estratégia em tempo real",
+      "RTS",
+      "jogo de guerra",
+      "império antigo",
+      "offline",
+      "construção",
+      "multiplayer"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "ru-ru": {
+    "description": "Постройте империю, ведите в бой огромные армии и покорите древний мир — 3D-стратегия в реальном времени (RTS) для ПК с Windows с кроссплеем: игроки на ПК и телефонах сражаются в одном матче.\n\nВыберите одну из 16 цивилизаций — у каждой свои войска, герои, здания и стиль игры: Афины, Бритты, Галлы, Германцы, Иберы, Карфаген, Куш, Македония, Маурья, Персия, Птолемеевский Египет, Рим, Селевкиды, Спарта, Хань, Âu Lạc.\n\n🔥 НОВОЕ: РЕАЛИСТИЧНЫЕ БОИ\n• Воины сходятся на настоящую дистанцию своего оружия: мечи вплотную, копья дальше, длинные пики дальше всех\n• Каждый удар в ближнем бою засчитывается в момент касания; раненый отшатывается, поднимает пыль и падает по направлению удара\n• Древо технологий переработано для каждой цивилизации, с новыми отрядами и зданиями\n• Умнее ИИ: тараны переходят к другому зданию при тесноте, войска сначала бьют воинов и жителей, а потом здания, а стены ИИ теперь с воротами\n• Плавнее на телефонах, рывков заметно меньше; отряды не застревают, не крутятся на месте и плавно проходят через ворота\n\n🗺️ 177 КАРТ\n• Равнины, острова, большие реки, оазисы, снежные леса, горные перевалы и вулканы\n• Случайные карты, четыре времени года, огромные поля сражений и редактор карт\n\n⚔️ ТАКТИКА И СРАЖЕНИЯ\n• Пехота, лучники, кавалерия, боевые слоны, осадные орудия, 8 типов военных кораблей\n• Более 40 исторических героев с уникальными умениями\n• Построения, контрюниты, дальность и рельеф — побеждайте тактикой, а не только числом\n\n🏯 СТРОИТЕЛЬСТВО И РАЗВИТИЕ\n• Добывайте пищу, дерево, камень и металл; превратите деревню в столицу\n• Три эпохи: Деревня → Городок → Город, десятки технологий, уникальные чудеса у каждой цивилизации\n• Стены, башни, ворота и гавани\n\n📴 ОДИНОЧНАЯ ИГРА — ОФЛАЙН\n• Играйте без интернета против ИИ с несколькими уровнями сложности\n• Кампания, 25 земель, четыре времени года, огромные карты\n• Редактор карт для создания собственных полей сражений\n\n🌐 МУЛЬТИПЛЕЕР — СОРЕВНОВАНИЯ\n• Сезонный рейтинговый PvP, одиночные и командные матчи\n• Кроссплей: игроки на ПК и телефонах сражаются в одном матче\n• Голосовой чат, друзья, кланы и таблицы лидеров\n\n📱 Чёткий 3D-рельеф, естественные отражения в воде и плавная, ровная частота кадров на телефонах, игровых ПК и скромных ноутбуках. Без рекламы, ничего не продаётся за реальные деньги. 15 языков.\n\nℹ️ Если реальных игроков недостаточно, в матчах (в том числе рейтинговых) могут участвовать соперники или союзники под управлением ИИ, подобранные под ваш ранг.\n\nЧасть графики, звуков и музыки — Wildfire Games, по лицензии CC BY-SA 3.0. Политика конфиденциальности: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — Условия использования: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "Постройте империю и покорите древний мир в 3D-стратегии в реальном времени. 16 цивилизаций, 177 карт, офлайн-игра против ИИ и рейтинговый PvP, где игроки на ПК и телефонах встречаются в одном матче.",
+    "whatsNew": "0.4.29\n- Реалистичнее бои: воины сходятся на дистанцию оружия, удар проходит в момент касания, раненый отшатывается в пыли и падает по направлению удара.\n- Гораздо плавнее на телефонах, рывков заметно меньше.\n- Отряды не застревают и не крутятся на месте; плавно проходят через ворота.\n- Древо технологий переработано для каждой цивилизации, новые отряды и здания.\n- Умнее ИИ при осаде: тараны меняют цель при тесноте, войска сначала бьют воинов и жителей; стены ИИ с воротами.",
+    "features": [
+      "16 цивилизаций со своими войсками, героями, зданиями и стилем игры",
+      "Пехота, лучники, кавалерия, боевые слоны, осадные орудия и 8 типов военных кораблей",
+      "Более 40 исторических героев с уникальными умениями",
+      "Построения, контрюниты, дальность и рельеф — тактика важнее численности",
+      "От деревни до столицы за три эпохи: десятки технологий и уникальные чудеса",
+      "177 карт: равнины, острова, реки, оазисы, снежные леса, перевалы – офлайн против ИИ или редактор",
+      "Сезонный рейтинговый PvP, соло и в команде — ПК и телефоны в одном матче",
+      "Без рекламы и покупок за реальные деньги; 15 языков",
+      "Реалистичные бои: настоящая дистанция оружия, удар в момент касания, раненые отшатываются"
+    ],
+    "searchTerms": [
+      "стратегия в реальном времени",
+      "RTS",
+      "военная стратегия",
+      "древний мир",
+      "офлайн",
+      "строительство",
+      "мультиплеер"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "th-th": {
+    "description": "สร้างจักรวรรดิ บัญชาการกองทัพมหาศาล และพิชิตโลกยุคโบราณ – เกมวางแผนเรียลไทม์ (RTS) กราฟิก 3D สำหรับพีซี Windows รองรับการเล่นข้ามแพลตฟอร์ม ผู้เล่นพีซีและโทรศัพท์ร่วมรบในแมตช์เดียวกันได้\n\nเลือก 1 จาก 16 อารยธรรม แต่ละฝ่ายมีหน่วยทหาร วีรบุรุษ สิ่งก่อสร้าง และสไตล์การเล่นเป็นของตัวเอง: เอเธนส์, Âu Lạc, บริตัน, คาร์เธจ, กอล, เจอร์แมนิก, ฮั่น, ไอบีเรีย, คูช, มาซิโดเนีย, เมาริยะ, เปอร์เซีย, อียิปต์ราชวงศ์ทอเลมี, โรมัน, เซลูซิด, สปาร์ตา\n\n🔥 ใหม่: การต่อสู้สมจริง\n• ทหารเข้าประชิดตามระยะอาวุธจริง: ดาบประชิดตัว หอกห่างออกมา หอกยาวไกลที่สุด\n• การโจมตีระยะประชิดเข้าเป้าตอนอาวุธกระทบพอดี ผู้ถูกตีเซถอยหลัง ฝุ่นฟุ้ง และล้มไปตามทิศของการโจมตี\n• ทำต้นไม้เทคโนโลยีใหม่ทั้งหมดสำหรับทุกอารยธรรม พร้อมหน่วยและสิ่งก่อสร้างใหม่\n• AI ฉลาดขึ้น: รถกระทุ้งย้ายไปอาคารอื่นเมื่อแออัด ทหารจัดการกองทัพและชาวบ้านก่อนแล้วค่อยโจมตีอาคาร และกำแพงของ AI มีประตู\n• ลื่นขึ้นบนมือถือ อาการกระตุกลดลงชัดเจน หน่วยไม่ติดขัดหรือหมุนอยู่กับที่ และผ่านประตูเมืองได้ลื่นไหล\n\n🗺️ 177 แผนที่\n• ที่ราบ เกาะ แม่น้ำใหญ่ โอเอซิสกลางทะเลทราย ป่าหิมะ ช่องเขา และภูเขาไฟ\n• แผนที่สุ่ม สี่ฤดูกาล สนามรบมหึมา และตัวแก้ไขแผนที่\n\n⚔️ กลยุทธ์และการต่อสู้\n• ทหารราบ พลธนู ทหารม้า ช้างศึก เครื่องจักรล้อมเมือง และเรือรบ 8 ประเภท\n• วีรบุรุษในประวัติศาสตร์กว่า 40 คนพร้อมทักษะเฉพาะตัว\n• การจัดทัพ การข่มกันของหน่วย ระยะโจมตี และภูมิประเทศ – ชนะด้วยกลยุทธ์ ไม่ใช่แค่จำนวน\n\n🏯 สร้างและเติบโต\n• เก็บอาหาร ไม้ หิน และโลหะ พัฒนาหมู่บ้านให้กลายเป็นเมืองหลวง\n• สามยุค หมู่บ้าน → เมือง → นคร เทคโนโลยีหลายสิบรายการ และสิ่งมหัศจรรย์เฉพาะของแต่ละอารยธรรม\n• กำแพงเมือง หอคอย ประตูเมือง และท่าเรือ\n\n📴 เล่นคนเดียว – ออฟไลน์\n• เล่นได้โดยไม่ต้องใช้อินเทอร์เน็ต สู้กับ AI หลายระดับความยาก\n• แคมเปญ, 25 ดินแดน, สี่ฤดูกาล, แผนที่ขนาดมหึมา\n• ตัวแก้ไขแผนที่สำหรับสร้างสนามรบของคุณเอง\n\n🌐 ผู้เล่นหลายคน – แข่งขัน\n• PvP จัดอันดับตามฤดูกาล ทั้งเดี่ยวและทีม\n• เล่นข้ามแพลตฟอร์ม: ผู้เล่นพีซีและโทรศัพท์ร่วมรบในแมตช์เดียวกัน\n• แชทเสียง เพื่อน แคลน และกระดานผู้นำ\n\n📱 ภูมิประเทศ 3D คมชัด เงาสะท้อนน้ำเป็นธรรมชาติ เฟรมเรตลื่นและนิ่งทั้งบนมือถือ พีซีเกมมิ่ง และโน้ตบุ๊กทั่วไป ไม่มีโฆษณา ไม่มีการขายสิ่งใดด้วยเงินจริง รองรับ 15 ภาษา\n\nℹ️ เมื่อผู้เล่นจริงไม่พอ แมตช์ (รวมถึงแมตช์จัดอันดับ) อาจมีคู่ต่อสู้หรือพันธมิตรที่ควบคุมโดย AI ซึ่งมีฝีมือเหมาะกับอันดับของคุณ\n\nกราฟิก เสียง และดนตรีบางส่วนจาก Wildfire Games ภายใต้สัญญาอนุญาต CC BY-SA 3.0 นโยบายความเป็นส่วนตัว: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — ข้อกำหนด: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "สร้างจักรวรรดิและพิชิตโลกยุคโบราณในเกมวางแผนเรียลไทม์ 3D มี 16 อารยธรรม 177 แผนที่ เล่นออฟไลน์กับ AI และ PvP จัดอันดับที่ผู้เล่นพีซีกับโทรศัพท์อยู่ในแมตช์เดียวกัน",
+    "whatsNew": "0.4.29\n- การต่อสู้สมจริงขึ้น: ทหารเข้าประชิดตามระยะอาวุธจริง ดาเมจเข้าตอนอาวุธกระทบพอดี ผู้ถูกตีเซถอยหลัง ฝุ่นฟุ้ง และล้มไปตามทิศของการโจมตี\n- ลื่นขึ้นมากบนมือถือ อาการกระตุกลดลงชัดเจน\n- ทหารและชาวบ้านไม่ติดขัดหรือหมุนอยู่กับที่อีกต่อไป เดินผ่านประตูเมืองได้ลื่นไหล\n- ทำต้นไม้เทคโนโลยีใหม่ทั้งหมดสำหรับทุกอารยธรรม พร้อมหน่วยและสิ่งก่อสร้างใหม่\n- AI ล้อมเมืองฉลาดขึ้น: รถกระทุ้งย้ายไปอาคารอื่นเมื่อแออัด ทหารจัดการกองทัพและชาวบ้านก่อนแล้วค่อยทำลายอาคาร และ AI สร้างกำแพงพร้อมประตู",
+    "features": [
+      "16 อารยธรรม แต่ละฝ่ายมีหน่วย วีรบุรุษ สิ่งก่อสร้าง และสไตล์การเล่นเฉพาะตัว",
+      "ทหารราบ พลธนู ทหารม้า ช้างศึก เครื่องจักรล้อมเมือง และเรือรบ 8 ประเภท",
+      "วีรบุรุษในประวัติศาสตร์กว่า 40 คนพร้อมทักษะเฉพาะตัว",
+      "การจัดทัพ การข่มกันของหน่วย ระยะโจมตี และภูมิประเทศ – กลยุทธ์ชนะจำนวน",
+      "พัฒนาหมู่บ้านสู่เมืองหลวงผ่านสามยุค เทคโนโลยีหลายสิบรายการ และสิ่งมหัศจรรย์",
+      "177 แผนที่: ที่ราบ เกาะ แม่น้ำ โอเอซิส ป่าหิมะ ช่องเขา – เล่นออฟไลน์กับ AI หรือสร้างแผนที่เอง",
+      "PvP จัดอันดับตามฤดูกาล เดี่ยวและทีม – พีซีและโทรศัพท์ในแมตช์เดียวกัน",
+      "ไม่มีโฆษณา ไม่มีการซื้อด้วยเงินจริง รองรับ 15 ภาษา",
+      "การต่อสู้สมจริง: ระยะอาวุธจริง ดาเมจเข้าตอนอาวุธกระทบ ผู้ถูกตีเซถอยหลัง"
+    ],
+    "searchTerms": [
+      "เกมวางแผนเรียลไทม์",
+      "RTS",
+      "เกมสงคราม",
+      "อาณาจักรโบราณ",
+      "ออฟไลน์",
+      "สร้างเมือง",
+      "เล่นหลายคน"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "tr-tr": {
+    "description": "Bir imparatorluk kur, büyük orduları yönet ve antik dünyayı fethet – Windows PC için 3D gerçek zamanlı strateji (RTS) oyunu; çapraz platform desteği sayesinde PC ve telefon oyuncuları aynı maçta buluşur.\n\nHer birinin kendine özgü birlikleri, kahramanları, binaları ve oyun tarzı olan 16 medeniyetten birini seç: Atina, Âu Lạc, Britonlar, Galyalılar, Germenler, Han, İberler, Kartaca, Kuş, Makedonya, Maurya, Pers, Ptolemaios Mısırı, Roma, Selevkoslar, Sparta.\n\n🔥 YENİ: GERÇEKÇİ SAVAŞLAR\n• Askerler silahlarının gerçek menziline kadar yaklaşır: kılıçlar yakından, mızraklar daha uzaktan, uzun mızraklar en uzaktan\n• Her yakın dövüş darbesi silah değdiği an işler; vurulan geri sendeler, toz kaldırır ve darbe yönüne düşer\n• Her medeniyet için baştan yapılan teknoloji ağacı, yeni birlikler ve binalar\n• Daha akıllı yapay zekâ: koçbaşları kalabalıkta başka binaya geçer, askerler önce asker ve köylülerle savaşıp sonra binalara saldırır, surlarına kapı yapar\n• Telefonlarda daha akıcı, takılmalar belirgin şekilde az; birlikler takılıp kalmaz, yerinde dönmez ve şehir kapılarından akıcı geçer\n\n🗺️ 177 HARİTA\n• Ovalar, adalar, büyük nehirler, çöl vahaları, karlı ormanlar, dağ geçitleri ve volkanlar\n• Rastgele haritalar, dört mevsim, devasa savaş alanları ve harita editörü\n\n⚔️ STRATEJİ VE SAVAŞ\n• Piyade, okçu, süvari, savaş filleri, kuşatma makineleri, 8 tür savaş gemisi\n• Eşsiz yeteneklere sahip 40'tan fazla tarihî kahraman\n• Düzenler, birlik üstünlükleri, menzil ve arazi – sayıyla değil taktikle kazan\n\n🏯 İNŞA ET VE BÜYÜ\n• Yiyecek, odun, taş ve metal topla; köyünü bir başkente dönüştür\n• Köy → Kasaba → Şehir olmak üzere üç çağ, onlarca teknoloji, her medeniyete özel harikalar\n• Surlar, kuleler, kapılar ve limanlar\n\n📴 TEK OYUNCULU – ÇEVRİMDIŞI\n• İnternetsiz oyna, farklı zorluk seviyelerindeki yapay zekâya karşı savaş\n• Kampanya, 25 diyar, dört mevsim, devasa haritalar\n• Kendi savaş alanlarını yaratman için harita editörü\n\n🌐 ÇOK OYUNCULU – REKABETÇİ\n• Sezonluk dereceli PvP, tekli ve takım maçları\n• Çapraz platform: PC ve telefon oyuncuları aynı maçta savaşır\n• Sesli sohbet, arkadaşlar, klanlar ve lider tabloları\n\n📱 Keskin 3D arazi, doğal su yansımaları ve telefonlarda, oyun bilgisayarlarında ve sıradan dizüstülerde akıcı, sabit kare hızı. Reklam yok, gerçek parayla satılan hiçbir şey yok. 15 dil.\n\nℹ️ Yeterli gerçek oyuncu olmadığında maçlarda (dereceli maçlar dahil) seviyene uygun yapay zekâ rakipler veya müttefikler yer alabilir.\n\nBazı grafikler, sesler ve müzikler Wildfire Games'e aittir ve CC BY-SA 3.0 lisansıyla kullanılmaktadır. Gizlilik politikası: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — Koşullar: https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "Bu 3D gerçek zamanlı strateji oyununda imparatorluğunu kur ve antik dünyayı fethet. 16 medeniyet, 177 harita, yapay zekâya karşı çevrimdışı oyun ve PC ile telefon oyuncularının aynı maçta buluştuğu dereceli PvP.",
+    "whatsNew": "0.4.29\n- Daha gerçekçi savaşlar: silahın gerçek menzili, darbe silah değdiği an işler, vurulan toz içinde sendeler ve darbe yönüne düşer.\n- Telefonlarda çok daha akıcı, takılmalar belirgin şekilde azaldı.\n- Birlikler artık takılıp kalmıyor, yerinde dönmüyor; kapılardan akıcı geçiyor.\n- Her medeniyet için yeni teknoloji ağacı; yeni birlikler ve binalar.\n- Daha akıllı yapay zekâ: koçbaşları kalabalıkta hedef değiştirir, askerler önce asker ve köylülerle savaşır; surlarda kapı var.",
+    "features": [
+      "Her birinin kendine özgü birlikleri, kahramanları, binaları ve oyun tarzı olan 16 medeniyet",
+      "Piyade, okçu, süvari, savaş filleri, kuşatma makineleri ve 8 tür savaş gemisi",
+      "Eşsiz yeteneklere sahip 40'tan fazla tarihî kahraman",
+      "Düzenler, birlik üstünlükleri, menzil ve arazi – sayı değil taktik kazandırır",
+      "Üç çağda köyden başkente: onlarca teknoloji ve medeniyete özel harikalar",
+      "177 harita: ovalar, adalar, nehirler, vahalar, karlı ormanlar, geçitler – yapay zekâya karşı çevrimdışı veya editör",
+      "Sezonluk dereceli PvP, tekli ve takım – PC ve telefon aynı maçta",
+      "Reklam yok, gerçek parayla satın alma yok; 15 dil",
+      "Gerçekçi savaşlar: gerçek silah menzili, tam zamanında isabet, geri sendeleyen hedefler"
+    ],
+    "searchTerms": [
+      "gerçek zamanlı strateji",
+      "RTS",
+      "savaş oyunu",
+      "antik imparatorluk",
+      "çevrimdışı",
+      "şehir kurma",
+      "çok oyunculu"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "zh-hans": {
+    "description": "建立帝国，统领大军，征服古代世界——一款适用于 Windows PC 的 3D 即时战略（RTS）游戏，支持跨平台对战，PC 与手机玩家可在同一场比赛中交锋。\n\n从 16 个文明中任选其一，每个文明都有独特的兵种、英雄、建筑和玩法：雅典、Âu Lạc、不列颠、迦太基、高卢、日耳曼、汉、伊比利亚、库施、马其顿、孔雀王朝、波斯、托勒密埃及、罗马、塞琉古、斯巴达。\n\n🔥 新内容：真实战斗\n• 士兵逼近到武器真正的攻击距离：剑贴身砍，矛稍远，长矛最远\n• 近战攻击在武器击中的瞬间生效；被击中者向后踉跄、扬起尘土，并顺着攻击方向倒下\n• 重做每个文明的科技树，新增兵种和建筑\n• 更聪明的 AI：冲车拥挤时转攻其他建筑，部队先对付士兵和村民再攻击建筑，城墙还会留城门\n• 手机上更流畅，卡顿明显减少；单位不再卡住或原地打转，穿过城门更顺畅\n\n🗺️ 177 张地图\n• 平原、岛屿、大河、沙漠绿洲、雪林、山口和火山\n• 随机地图、四季、超大战场和地图编辑器\n\n⚔️ 战略与战斗\n• 步兵、弓箭手、骑兵、战象、攻城器械，以及 8 种战舰\n• 40 多位拥有独特技能的历史英雄\n• 阵型、兵种克制、射程与地形——靠战术取胜，而不只是靠人数\n\n🏯 建设与发展\n• 采集食物、木材、石料和金属，把村庄发展成都城\n• 村庄 → 城镇 → 城市三个时代，数十项科技，每个文明都有专属奇观\n• 城墙、塔楼、城门和港口\n\n📴 单人游戏——离线\n• 无需联网，与多种难度的 AI 对战\n• 战役、25 片土地、四季变换、超大地图\n• 地图编辑器，打造属于你的战场\n\n🌐 多人游戏——竞技\n• 赛季制排位 PvP，单人与组队对战\n• 跨平台：PC 与手机玩家在同一场比赛中并肩作战或正面交锋\n• 语音聊天、好友、公会和排行榜\n\n📱 清晰的 3D 地形、自然的水面倒影，在手机、高性能游戏电脑和普通笔记本上都能保持流畅稳定的帧率。无广告，不出售任何需要真实货币购买的内容。支持 15 种语言。\n\nℹ️ 当真实玩家不足时，比赛（包括排位赛）中可能会有与你段位相当的 AI 对手或队友。\n\n部分图形、音效和音乐来自 Wildfire Games，采用 CC BY-SA 3.0 许可。隐私政策：https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — 条款：https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "建立帝国、征服古代世界的 3D 即时战略游戏。16 个文明、177 张地图，可离线对战 AI，也可参加排位 PvP，PC 与手机玩家同场竞技。",
+    "whatsNew": "0.4.29\n- 战斗更真实：士兵逼近到武器真正的攻击距离，武器击中的瞬间才造成伤害，被击中者向后踉跄、扬起尘土，并顺着攻击方向倒下。\n- 手机上流畅许多，卡顿明显减少。\n- 士兵和村民不再卡住或原地打转，穿过城门更顺畅。\n- 重做每个文明的科技树，新增兵种和建筑。\n- AI 攻城更聪明：冲车拥挤时会转攻其他建筑，部队先对付士兵和村民再拆建筑；AI 会修建带城门的城墙。",
+    "features": [
+      "16 个文明，各有独特的兵种、英雄、建筑和玩法",
+      "步兵、弓箭手、骑兵、战象、攻城器械和 8 种战舰",
+      "40 多位拥有独特技能的历史英雄",
+      "阵型、兵种克制、射程与地形——战术胜于人数",
+      "历经三个时代，将村庄发展为都城，数十项科技与专属奇观",
+      "177 张地图：平原、岛屿、大河、绿洲、雪林、山口——离线对战 AI 或使用地图编辑器",
+      "赛季制排位 PvP，单人与组队，PC 与手机同场竞技",
+      "无广告，无真实货币购买；支持 15 种语言",
+      "真实战斗：符合武器的攻击距离，击中瞬间造成伤害，被击中者后退踉跄"
+    ],
+    "searchTerms": [
+      "即时战略",
+      "RTS",
+      "战争策略",
+      "古代帝国",
+      "单机离线",
+      "建造经营",
+      "多人对战"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  },
+  "zh-hant": {
+    "description": "建立帝國，統率大軍，征服古代世界——一款適用於 Windows PC 的 3D 即時戰略（RTS）遊戲，支援跨平台對戰，PC 與手機玩家可在同一場對戰中交鋒。\n\n從 16 個文明中任選其一，每個文明都有獨特的兵種、英雄、建築和玩法：雅典、Âu Lạc、不列顛、迦太基、高盧、日耳曼、漢、伊比利亞、庫施、馬其頓、孔雀王朝、波斯、托勒密埃及、羅馬、塞琉古、斯巴達。\n\n🔥 新內容：真實戰鬥\n• 士兵逼近到武器真正的攻擊距離：劍貼身砍，矛稍遠，長矛最遠\n• 近戰攻擊在武器擊中的瞬間生效；被擊中者向後踉蹌、揚起塵土，並順著攻擊方向倒下\n• 重做每個文明的科技樹，新增兵種與建築\n• 更聰明的 AI：衝車擁擠時轉攻其他建築，部隊先對付士兵和村民再攻擊建築，城牆也會留城門\n• 手機上更流暢，卡頓明顯減少；單位不再卡住或原地打轉，穿過城門更順暢\n\n🗺️ 177 張地圖\n• 平原、島嶼、大河、沙漠綠洲、雪林、山口和火山\n• 隨機地圖、四季、超大戰場和地圖編輯器\n\n⚔️ 戰略與戰鬥\n• 步兵、弓箭手、騎兵、戰象、攻城器械，以及 8 種戰艦\n• 40 多位擁有獨特技能的歷史英雄\n• 陣型、兵種相剋、射程與地形——靠戰術取勝，而不只是靠人數\n\n🏯 建設與發展\n• 採集食物、木材、石材和金屬，把村莊發展成都城\n• 村莊 → 城鎮 → 城市三個時代，數十項科技，每個文明都有專屬奇觀\n• 城牆、塔樓、城門和港口\n\n📴 單人遊戲——離線\n• 不需連網，與多種難度的 AI 對戰\n• 戰役、25 片土地、四季變換、超大地圖\n• 地圖編輯器，打造屬於你的戰場\n\n🌐 多人遊戲——競技\n• 賽季制排位 PvP，單人與組隊對戰\n• 跨平台：PC 與手機玩家在同一場對戰中並肩作戰或正面交鋒\n• 語音聊天、好友、公會和排行榜\n\n📱 清晰的 3D 地形、自然的水面倒影，在手機、高效能電競電腦和一般筆電上都能維持流暢穩定的幀率。無廣告，不販售任何需以真實貨幣購買的內容。支援 15 種語言。\n\nℹ️ 當真實玩家不足時，對戰（包括排位賽）中可能會有與你段位相當的 AI 對手或隊友。\n\n部分圖像、音效和音樂來自 Wildfire Games，採用 CC BY-SA 3.0 授權。隱私權政策：https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/privacy.html — 條款：https://huynhcongchanh23082000-dot.github.io/legendary-king-rts-data/terms.html",
+    "shortDescription": "建立帝國、征服古代世界的 3D 即時戰略遊戲。16 個文明、177 張地圖，可離線對戰 AI，也可參加排位 PvP，PC 與手機玩家同場競技。",
+    "whatsNew": "0.4.29\n- 戰鬥更真實：士兵逼近到武器真正的攻擊距離，武器擊中的瞬間才造成傷害，被擊中者向後踉蹌、揚起塵土，並順著攻擊方向倒下。\n- 手機上流暢許多，卡頓明顯減少。\n- 士兵和村民不再卡住或原地打轉，穿過城門更順暢。\n- 重做每個文明的科技樹，新增兵種與建築。\n- AI 攻城更聰明：衝車擁擠時會轉攻其他建築，部隊先對付士兵和村民再拆建築；AI 會建造附城門的城牆。",
+    "features": [
+      "16 個文明，各有獨特的兵種、英雄、建築和玩法",
+      "步兵、弓箭手、騎兵、戰象、攻城器械和 8 種戰艦",
+      "40 多位擁有獨特技能的歷史英雄",
+      "陣型、兵種相剋、射程與地形——戰術勝於人數",
+      "歷經三個時代，將村莊發展為都城，數十項科技與專屬奇觀",
+      "177 張地圖：平原、島嶼、大河、綠洲、雪林、山口——離線對戰 AI 或使用地圖編輯器",
+      "賽季制排位 PvP，單人與組隊，PC 與手機同場競技",
+      "無廣告，無真實貨幣購買；支援 15 種語言",
+      "真實戰鬥：符合武器的攻擊距離，擊中瞬間造成傷害，被擊中者後退踉蹌"
+    ],
+    "searchTerms": [
+      "即時戰略",
+      "RTS",
+      "戰爭策略",
+      "古代帝國",
+      "單機離線",
+      "建造經營",
+      "多人對戰"
+    ],
+    "shortTitle": "Legendary King - RTS"
+  }
+}
