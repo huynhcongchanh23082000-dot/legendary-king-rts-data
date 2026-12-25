@@ -1,6 +1,6 @@
 # Điều khoản sử dụng — Legendary King - RTS
 
-*Cập nhật lần cuối: 19/11/2026*
+*Cập nhật lần cuối: 25/12/2026*
 
 Khi tải, cài đặt hoặc chơi Legendary King - RTS ("trò chơi"), bạn đồng ý với các điều khoản dưới đây. Trò chơi do cá nhân **Huỳnh Công Chánh** phát triển và phát hành.
 
@@ -22,7 +22,9 @@ Bạn không được:
 Bạn có thể **Chặn** và **Báo cáo** người chơi khác trong mục Bạn bè. Chúng tôi có quyền xóa tên, khóa chat, trừ điểm hoặc khóa tài khoản vi phạm mà không cần báo trước.
 
 ## 4. Xu và vật phẩm
-Xu và vật phẩm trong trò chơi chỉ kiếm được bằng cách chơi, **không có giá trị bằng tiền**, không đổi ra tiền và không được mua bán giữa người chơi. Chúng tôi có thể điều chỉnh, hiệu chỉnh hoặc thu hồi Xu và vật phẩm có được do lỗi hoặc gian lận.
+Xu và vật phẩm trong trò chơi chỉ kiếm được bằng cách chơi hoặc xem quảng cáo có thưởng, không bán lấy tiền, **không có giá trị bằng tiền**, không đổi ra tiền và không được mua bán giữa người chơi. Chúng tôi có thể điều chỉnh, hiệu chỉnh hoặc thu hồi Xu và vật phẩm có được do lỗi hoặc gian lận.
+
+**Gói "Gỡ quảng cáo 30 ngày" (chỉ có trên bản Android tải từ Google Play).** Trả một lần, có tác dụng 30 ngày kể từ lúc mua, **không tự gia hạn**; hết hạn thì mua lại nếu muốn. Gói chỉ gỡ quảng cáo, không cộng sức mạnh hay điểm xếp hạng. Việc thanh toán và hoàn tiền do Google Play xử lý theo chính sách của Google Play.
 
 ## 5. Dịch vụ trực tuyến
 Các chế độ trực tuyến cần kết nối mạng và dùng dịch vụ của Unity. Chúng tôi cố gắng giữ dịch vụ ổn định nhưng không bảo đảm dịch vụ luôn liên tục, không lỗi. Trò chơi có thể được cập nhật, thay đổi hoặc ngừng một phần tính năng.
@@ -48,7 +50,7 @@ Huỳnh Công Chánh — **huynhcongchanh23082000@gmail.com**
 
 # Terms of Service — Legendary King - RTS
 
-*Last updated: 19 November 2026*
+*Last updated: 25 December 2026*
 
 By downloading, installing or playing Legendary King - RTS ("the game") you agree to these terms. The game is developed and published by the individual developer **Huỳnh Công Chánh**.
 
@@ -70,7 +72,9 @@ You must not:
 You can **Block** and **Report** players in Friends. We may remove names, mute chat, deduct points or suspend accounts that break these rules without notice.
 
 ## 4. Coins and items
-Coins and items are earned only by playing, **have no monetary value**, cannot be exchanged for money and may not be traded between players. We may adjust or remove Coins and items obtained through bugs or cheating.
+Coins and items are earned only by playing or by watching rewarded ads, are not sold for money, **have no monetary value**, cannot be exchanged for money and may not be traded between players. We may adjust or remove Coins and items obtained through bugs or cheating.
+
+**"No ads for 30 days" (Android version from Google Play only).** One payment, valid for 30 days from the purchase, **no automatic renewal**; buy it again afterwards if you wish. It only removes ads and gives no strength or rank points. Payments and refunds are handled by Google Play under Google Play's policies.
 
 ## 5. Online services
 Online modes need an internet connection and use Unity services. We aim to keep them running but do not guarantee uninterrupted, error-free service. The game may be updated, changed or have features withdrawn.
