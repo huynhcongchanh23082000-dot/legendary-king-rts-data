@@ -1,6 +1,6 @@
 # Chính sách quyền riêng tư — Legendary King - RTS
 
-*Cập nhật lần cuối: 21/11/2026*
+*Cập nhật lần cuối: 25/12/2026*
 
 Legendary King - RTS ("trò chơi") do cá nhân **Huỳnh Công Chánh** ("chúng tôi") phát triển và phát hành. Chính sách này cho biết trò chơi thu thập những dữ liệu nào, dùng để làm gì và bạn có những quyền gì.
 
@@ -16,15 +16,19 @@ Legendary King - RTS ("trò chơi") do cá nhân **Huỳnh Công Chánh** ("chú
 | **Tin nhắn chat** (chữ) | Khi bạn gửi tin trong kênh Thế giới, Phòng hoặc tin riêng | Chuyển tin tới người nhận |
 | **Giọng nói** (micro) | Chỉ khi bạn tự bấm nút MIC trong trận có người chơi thật | Truyền trực tiếp tới người cùng trận hoặc cùng đội; **không ghi âm, không lưu lại** |
 | **Báo cáo vi phạm**: ai báo cáo, tên người bị báo cáo, lý do, thời gian | Khi bạn bấm Báo cáo | Xử lý hành vi xấu |
+| **Mã băm của mã khôi phục 12 ký tự** (chỉ lưu bản băm một chiều trong dữ liệu riêng tư; máy chủ không lưu mã gốc) | Khi bạn đăng ký mật khẩu hoặc bấm **Tạo mã khôi phục** | Xác minh để đặt lại mật khẩu khi quên mật khẩu mà không cần thu thập email |
+| **Báo lỗi kỹ thuật**: ghi chú của bạn (nếu có), ảnh chụp khung hình trong trò chơi đã nén nhẹ, vài chục dòng nhật ký lỗi gần nhất và thông tin phiên bản/thiết bị | Khi bạn chủ động bấm **Báo lỗi** hoặc khi trò chơi gặp lỗi treo/văng nghiêm trọng | Giúp chúng tôi nhìn thấy lỗi và sửa nhanh ở bản cập nhật kế tiếp |
 | **Địa chỉ IP** (tạm thời) | Khi chơi trực tuyến hoặc trong mạng nội bộ (LAN) | Kết nối các máy trong trận; không lưu lâu dài |
 
-Micro mặc định **tắt**; trò chơi chỉ xin quyền micro khi bạn bấm nút MIC lần đầu, và bạn có thể tắt bất cứ lúc nào. Trò chơi **không** thu thập vị trí, danh bạ, ảnh, thông tin thanh toán hay mã quảng cáo. Trò chơi **không có quảng cáo** và **không bán gì bằng tiền thật**. Cài đặt, trận đã lưu và ngôn ngữ chỉ nằm trên máy của bạn.
+Micro mặc định **tắt**; trò chơi chỉ xin quyền micro khi bạn bấm nút MIC lần đầu, và bạn có thể tắt bất cứ lúc nào. Trò chơi **không** thu thập vị trí, danh bạ, ảnh trong máy hay thông tin thanh toán. Bản Android bán một món duy nhất, gói **Gỡ quảng cáo 30 ngày**: việc mua do **Google Play** xử lý, trò chơi chỉ biết gói đã được mua hay chưa và mua lúc nào. Cài đặt, trận đã lưu và ngôn ngữ chỉ nằm trên máy của bạn.
 
 ## 2. Bên xử lý dữ liệu
 
 Dữ liệu trực tuyến được lưu và xử lý bởi **Unity Technologies** thông qua các dịch vụ Unity Gaming Services: Authentication, Cloud Save, Leaderboards, Friends, Lobby, Relay và Vivox (chat chữ và giọng nói). Unity là bên xử lý dữ liệu thay mặt chúng tôi. Xem chính sách của Unity: https://unity.com/legal/privacy-policy
 
-Chúng tôi **không bán** và **không chia sẻ** dữ liệu của bạn cho bên thứ ba vì mục đích quảng cáo.
+Bản Android có quảng cáo do **Google AdMob** cung cấp (sau mỗi trận và khi bạn bấm xem trong mục Nhiệm vụ); bản máy tính không có. Để hiển thị và đo quảng cáo, Google thu thập **mã quảng cáo** của máy, địa chỉ IP, thông tin thiết bị và tương tác với quảng cáo. Bạn có thể xoá hoặc đặt lại mã quảng cáo trong cài đặt Android (Google › Quảng cáo); tại châu Âu và một số bang của Mỹ, trò chơi hỏi ý bạn trước và bạn đổi lựa chọn bằng nút **Tuỳ chọn quảng cáo**. Cách Google dùng dữ liệu: https://policies.google.com/technologies/partner-sites
+
+Chúng tôi **không bán** dữ liệu của bạn lấy tiền. Trên bản Android, dữ liệu quảng cáo nêu trên được chia sẻ với Google để hiển thị quảng cáo.
 
 ## 3. Thời gian lưu giữ
 
@@ -60,7 +64,7 @@ Huỳnh Công Chánh — **huynhcongchanh23082000@gmail.com**
 
 # Privacy Policy — Legendary King - RTS
 
-*Last updated: 21 November 2026*
+*Last updated: 25 December 2026*
 
 Legendary King - RTS ("the game") is developed and published by the individual developer **Huỳnh Công Chánh** ("we"). This policy explains what the game collects, why, and your rights.
 
@@ -76,15 +80,19 @@ Legendary King - RTS ("the game") is developed and published by the individual d
 | **Chat messages** (text) | When you write in World, Room or private chat | Deliver messages |
 | **Voice** (microphone) | Only when you press the MIC button in a match with real players | Streamed live to players in the same match or team; **never recorded or stored** |
 | **Reports**: reporter, reported name, reason, time | When you press Report | Deal with abuse |
+| **One-way hash of your 12-character recovery code** (stored privately as a salted hash; the server never stores the plaintext code) | When you create a password or press **Create Recovery Code** | Verify your recovery code to reset a forgotten password without collecting an email address |
+| **Bug & crash reports**: your optional note, a compressed screenshot of the in-game screen, recent technical error log lines, and game version/device model | When you press **Report Bug** or when the game encounters a severe crash or freeze | Help us reproduce and fix technical bugs quickly |
 | **IP address** (temporarily) | When playing online or on a local network | Connect players in a match; not stored long-term |
 
-The microphone is **off** by default; the game asks for microphone permission only when you first press MIC, and you can turn it off at any time. The game does **not** collect location, contacts, photos, payment data or advertising IDs. There are **no ads** and **no real-money purchases**. Settings, saved games and language stay on your device.
+The microphone is **off** by default; the game asks for microphone permission only when you first press MIC, and you can turn it off at any time. The game does **not** collect location, contacts, photos on your device or payment data. The Android version sells one item, the **30 days without ads** pack: the purchase is handled by **Google Play**, and the game only learns whether and when the pack was bought. Settings, saved games and language stay on your device.
 
 ## 2. Processors
 
 Online data is stored and processed by **Unity Technologies** through Unity Gaming Services (Authentication, Cloud Save, Leaderboards, Friends, Lobby, Relay, Vivox text and voice chat), acting on our behalf. Unity's privacy policy: https://unity.com/legal/privacy-policy
 
-We do **not sell** your data or share it with third parties for advertising.
+The Android version shows ads supplied by **Google AdMob** (after a match, and when you choose to watch one under Quests); the PC version shows none. To show and measure ads, Google collects the device's **advertising ID**, IP address, device information and interactions with ads. You can delete or reset the advertising ID in Android settings (Google › Ads); in Europe and some US states the game asks for your choice first, and you can change it with the **Ad choices** button. How Google uses data: https://policies.google.com/technologies/partner-sites
+
+We do **not sell** your data for money. In the Android version, the advertising data described above is shared with Google to show ads.
 
 ## 3. Retention
 
